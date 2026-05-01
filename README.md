@@ -1,2 +1,43 @@
-# -Agent-AI-
-集成任务规划、自动批改、错误分析与基于 FAISS 的 RAG 知识检索机制，并通过工具调用实现代码执行验证。同时设计 Web 可视化界面与 Docker 部署方案，使系统具备完整工程落地能力。
+
+# 🚀 Multi-Agent AI Learning System (Pro)
+
+## ✨ Highlights
+- 🧠 Multi-Agent Orchestration (Planner / Grader / Analyzer / Tutor)
+- 📚 RAG (FAISS vector store)
+- ⚙️ Tooling (secure code runner)
+- 🌐 Streamlit Web UI
+- 🧩 Modular structure (agents / tools / rag)
+- 🐳 Docker-ready
+
+## 📦 Structure
+```
+src/
+  agents/
+  rag/
+  tools/
+  config/
+app.py
+main.py
+```
+
+## ⚙️ Setup
+```bash
+pip install -r requirements.txt
+export OPENAI_API_KEY=your_key
+```
+
+## ▶️ CLI
+```bash
+python main.py
+```
+
+## 🌐 Web
+```bash
+streamlit run app.py
+```
+
+## 🐳 Docker
+```bash
+docker build -t multi-agent-ai .
+docker run -p 8501:8501 multi-agent-ai
+```
